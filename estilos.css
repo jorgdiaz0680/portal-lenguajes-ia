@@ -1,0 +1,45 @@
+body {
+font-family: Arial, sans-serif;
+margin: 0;
+background: #f4f4f4;
+}
+
+header {
+background: #222;
+color: white;
+padding: 15px;
+}
+
+header a {
+color: white;
+text-decoration: none;
+}
+
+section {
+padding: 20px;
+background: white;
+margin: 20px;
+border-radius: 8px;
+}
+
+table {
+width: 100%;
+border-collapse: collapse;
+}
+
+table, th, td {
+border: 1px solid #333;
+}
+
+th, td {
+padding: 10px;
+text-align: center;
+}
+
+img {
+margin-top: 10px;
+}
+
+iframe {
+margin-top: 10px;
+}
